@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LUMÉRE Wedding Planner Kit - Rencanakan pernikahan impianmu secara praktis, terorganisir, dan hemat anggaran dengan paket planner digital premium kami.">
+    <meta name="keywords" content="wedding planner, planner pernikahan, checklist pernikahan, budget planner, undangan digital canva, mockup pernikahan">
+    <meta name="author" content="LUMÉRE Wedding Group">
+    
+    <title>LUMÉRE WEDDING - Wedding Planner Kit Premium</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS Custom Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar-container">
+        <div class="navbar-wrapper max-width-container">
+            <a href="#" class="logo-text" id="nav-logo">
+                💍 LUMÉRE <span class="logo-sub">WEDDING</span>
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#fitur" class="nav-link" id="link-fitur">Mengapa Kami</a>
+                <a href="#paket" class="nav-link" id="link-paket">Pilihan Paket</a>
+                <a href="#testimoni" class="nav-link" id="link-testimoni">Testimoni</a>
+                <a href="#faq" class="nav-link" id="link-faq">Tanya Jawab</a>
+                <a href="#kelompok" class="nav-link" id="link-kelompok">Tim Kami</a>
+            </nav>
+            <a href="#paket" class="btn btn-primary nav-cta-btn" id="btn-nav-cta">Dapatkan Sekarang</a>
+            <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Buka Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Navigation -->
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer">
+        <button class="mobile-menu-close" id="mobile-menu-close" aria-label="Tutup Menu">
+            <i class="fa-solid fa-times"></i>
+        </button>
+        <div class="mobile-nav-links">
+            <a href="#fitur" class="mobile-link" id="mob-link-fitur">Mengapa Kami</a>
+            <a href="#paket" class="mobile-link" id="mob-link-paket">Pilihan Paket</a>
+            <a href="#testimoni" class="mobile-link" id="mob-link-testimoni">Testimoni</a>
+            <a href="#faq" class="mobile-link" id="mob-link-faq">Tanya Jawab</a>
+            <a href="#kelompok" class="mobile-link" id="mob-link-kelompok">Tim Kami</a>
+            <a href="#paket" class="btn btn-primary" id="btn-mob-cta">Dapatkan Sekarang</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-content-wrapper max-width-container">
+            <div class="hero-card">
+                <span class="hero-badge">💍 Premium Wedding Planner Kit</span>
+                <h1 class="hero-title">Rencanakan Pernikahan Impianmu dengan Lebih Mudah & Terorganisir</h1>
+                <p class="hero-description">
+                    LUMÉRE Wedding Planner Kit membantu calon pengantin mempersiapkan seluruh rangkaian acara pernikahan secara praktis. Kelola anggaran, pilih vendor, hingga susun rundown acara dalam satu paket digital yang elegan.
+                </p>
+                <div class="hero-highlight-box">
+                    <span class="highlight-icon">💖</span>
+                    <span class="highlight-text">Semua kebutuhan perencanaan pernikahan dalam satu paket digital yang elegan & mudah digunakan.</span>
+                </div>
+                <div class="hero-promo-container">
+                    <div class="promo-text-group">
+                        <span class="promo-label">Promo Simulasi Pembelian (Tugas Kuliah):</span>
+                        <div class="price-display">
+                            <span class="price-old">Rp149.000</span>
+                            <span class="price-new">Hanya Rp1,00</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary btn-large btn-pulse checkout-trigger-btn" data-package="Ultimate Package" data-price="1" id="btn-hero-cta">
+                        <i class="fa-solid fa-cart-shopping"></i> DAPATKAN SEKARANG
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Stats Bar -->
+    <section class="stats-bar-section">
+        <div class="stats-bar-wrapper max-width-container">
+            <div class="stat-item">
+                <div class="stat-icon"><i class="fa-solid fa-infinity"></i></div>
+                <div class="stat-info">
+                    <h4>Akses Selamanya</h4>
+                    <p>Sekali beli, bebas pakai kapan saja</p>
+                </div>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <div class="stat-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                <div class="stat-info">
+                    <h4>Multi-Device</h4>
+                    <p>Bisa dibuka di HP, Laptop & Tablet</p>
+                </div>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <div class="stat-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                <div class="stat-info">
+                    <h4>Format Lengkap</h4>
+                    <p>File PDF, Excel & Canva siap pakai</p>
+                </div>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <div class="stat-icon"><i class="fa-solid fa-circle-check"></i></div>
+                <div class="stat-info">
+                    <h4>Mudah Digunakan</h4>
+                    <p>Tanpa perlu keahlian desain/teknis</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing/Packages Section -->
+    <section class="packages-section" id="paket">
+        <div class="max-width-container">
+            <div class="section-header text-center">
+                <span class="section-tagline">📦 Pilihan Paket Eksklusif</span>
+                <h2 class="section-title">Pilih Paket yang Sesuai dengan Kebutuhanmu</h2>
+                <p class="section-subtitle">Dapatkan kemudahan merencanakan hari bahagia Anda dengan file digital siap pakai kami.</p>
+            </div>
+            
+            <div class="packages-grid">
+                <!-- Basic Package -->
+                <div class="package-card" id="pkg-basic">
+                    <div class="package-header">
+                        <h3 class="package-name">Basic Package</h3>
+                        <p class="package-desc">Cocok untuk pasangan yang baru memulai persiapan.</p>
+                        <div class="package-price">
+                            <span class="currency">Rp</span>
+                            <span class="price-val">49.000</span>
+                        </div>
+                    </div>
+                    <div class="package-divider"></div>
+                    <div class="package-body">
+                        <span class="package-includes-title">Isi Paket (5 File Digital):</span>
+                        <ul class="package-features-list">
+                            <li><span class="check-icon">✓</span> Wedding Checklist</li>
+                            <li><span class="check-icon">✓</span> Budget Planner</li>
+                            <li><span class="check-icon">✓</span> Guest List</li>
+                            <li><span class="check-icon">✓</span> Wedding Timeline</li>
+                            <li><span class="check-icon">✓</span> Vendor Checklist</li>
+                        </ul>
+                    </div>
+                    <div class="package-footer">
+                        <button class="btn btn-secondary btn-full checkout-trigger-btn" data-package="Basic Package" data-price="49000" id="btn-buy-basic">Pilih Basic</button>
+                    </div>
+                </div>
+
+                <!-- Premium Package (Best Seller) -->
+                <div class="package-card best-seller" id="pkg-premium">
+                    <div class="best-seller-tag">⭐ BEST SELLER</div>
+                    <div class="package-header">
+                        <h3 class="package-name">Premium Package</h3>
+                        <p class="package-desc">Semua isi Basic Package ditambah tool tambahan yang krusial.</p>
+                        <div class="package-price">
+                            <span class="currency">Rp</span>
+                            <span class="price-val">99.000</span>
+                        </div>
+                    </div>
+                    <div class="package-divider"></div>
+                    <div class="package-body">
+                        <span class="package-includes-title">Isi Paket (11 File Digital):</span>
+                        <ul class="package-features-list">
+                            <li class="premium-feature"><span class="check-icon">✓</span> Semua Isi Basic Package</li>
+                            <li><span class="check-icon">✓</span> Rundown Acara</li>
+                            <li><span class="check-icon">✓</span> Wedding Moodboard</li>
+                            <li><span class="check-icon">✓</span> Template Undangan Digital (Canva)</li>
+                            <li><span class="check-icon">✓</span> Wedding Photo Checklist</li>
+                            <li><span class="check-icon">✓</span> RSVP Tracker</li>
+                            <li><span class="check-icon">✓</span> Vendor Comparison Sheet</li>
+                        </ul>
+                    </div>
+                    <div class="package-footer">
+                        <button class="btn btn-primary btn-full btn-glow checkout-trigger-btn" data-package="Premium Package" data-price="99000" id="btn-buy-premium">Pilih Premium</button>
+                    </div>
+                </div>
+
+                <!-- Ultimate Package -->
+                <div class="package-card" id="pkg-ultimate">
+                    <div class="package-header">
+                        <h3 class="package-name">Ultimate Package</h3>
+                        <p class="package-desc">Solusi all-in-one terlengkap dengan kalkulator otomatis dan e-book.</p>
+                        <div class="package-price">
+                            <span class="currency">Rp</span>
+                            <span class="price-val">149.000</span>
+                        </div>
+                    </div>
+                    <div class="package-divider"></div>
+                    <div class="package-body">
+                        <span class="package-includes-title">Isi Paket (20+ File Digital):</span>
+                        <ul class="package-features-list">
+                            <li class="premium-feature"><span class="check-icon">✓</span> Semua Isi Premium Package</li>
+                            <li><span class="check-icon">✓</span> Honeymoon Planner</li>
+                            <li><span class="check-icon">✓</span> Seating Plan</li>
+                            <li><span class="check-icon">✓</span> Script MC Wedding</li>
+                            <li><span class="check-icon">✓</span> Wedding Music Playlist</li>
+                            <li><span class="check-icon">✓</span> Budget Calculator (Excel)</li>
+                            <li><span class="check-icon">✓</span> Instagram Wedding Template</li>
+                            <li class="highlight-feature"><span class="check-icon">✓</span> Bonus E-book "Tips Hemat Pernikahan"</li>
+                        </ul>
+                    </div>
+                    <div class="package-footer">
+                        <button class="btn btn-secondary btn-full checkout-trigger-btn" data-package="Ultimate Package" data-price="149000" id="btn-buy-ultimate">Pilih Ultimate</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="simulation-note-box">
+                <i class="fa-solid fa-circle-info"></i>
+                <span><strong>Ketentuan Tugas Kuliah:</strong> Seluruh paket di atas dapat dibeli dengan harga promo simulasi sebesar <strong>Rp1,00 (Satu Rupiah)</strong> pada tahap pembayaran QRIS.</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us / Features -->
+    <section class="features-section" id="fitur">
+        <div class="max-width-container">
+            <div class="section-header text-center">
+                <span class="section-tagline">🌟 Fitur Utama</span>
+                <h2 class="section-title">Mengapa Memilih LUMÉRE Wedding Planner Kit?</h2>
+                <p class="section-subtitle">Kami memahami betapa pentingnya detail pernikahan Anda. LUMÉRE hadir untuk memberikan kenyamanan dan kontrol penuh.</p>
+            </div>
+
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-wallet"></i>
+                    </div>
+                    <h3>Budget Lebih Terencana</h3>
+                    <p>Membantu mencatat dan mengontrol seluruh pengeluaran pernikahan agar tetap sesuai anggaran dan terhindar dari pengeluaran tak terduga.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-calendar-days"></i>
+                    </div>
+                    <h3>Timeline yang Jelas</h3>
+                    <p>Panduan persiapan mulai dari H-12 bulan hingga hari pernikahan sehingga Anda mengetahui kapan harus menghubungi vendor tanpa terburu-buru.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-list-check"></i>
+                    </div>
+                    <h3>Checklist Lengkap</h3>
+                    <p>Seluruh kebutuhan mulai dari venue, vendor, dekorasi, katering, hingga detail terkecil perlengkapan pengantin tersedia dalam satu daftar rapi.</p>
+                </div>
+                <!-- Feature 4 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <h3>Praktis Digunakan</h3>
+                    <p>Seluruh file dapat diakses dengan mudah melalui smartphone, tablet, maupun laptop kapan saja dan di mana saja (cloud-ready).</p>
+                </div>
+                <!-- Feature 5 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h3>Template Siap Pakai</h3>
+                    <p>Template undangan digital yang menawan, spreadsheet anggaran siap pakai, serta dokumen pelacak tamu dapat langsung Anda gunakan secara instan.</p>
+                </div>
+                <!-- Feature 6 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                    </div>
+                    <h3>Akses Selamanya</h3>
+                    <p>Sekali membeli, seluruh file akan menjadi milik Anda sepenuhnya tanpa ada biaya bulanan atau batas waktu kedaluwarsa.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section" id="testimoni">
+        <div class="max-width-container">
+            <div class="section-header text-center">
+                <span class="section-tagline">💬 Feedback Klien</span>
+                <h2 class="section-title">Apa Kata Mereka yang Menggunakan LUMÉRE?</h2>
+                <p class="section-subtitle">Lebih dari ratusan pasangan telah mempercayakan perencanaan hari istimewa mereka dengan kit digital kami.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <!-- Testi 1 -->
+                <div class="testimonial-card">
+                    <div class="stars-rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testi-text">
+                        "Wedding Planner Kit ini sangat membantu kami mengatur jadwal dan anggaran. Semua kebutuhan sudah tersedia dalam satu paket sehingga persiapan terasa jauh lebih mudah."
+                    </p>
+                    <div class="testi-author">
+                        <div class="author-avatar">AK</div>
+                        <div class="author-info">
+                            <h4>Amanda & Kevin</h4>
+                            <p>Pengantin Baru</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testi 2 -->
+                <div class="testimonial-card">
+                    <div class="stars-rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testi-text">
+                        "Checklist dan timeline-nya lengkap. Kami tidak lagi khawatir ada persiapan yang terlupakan menjelang hari pernikahan kami."
+                    </p>
+                    <div class="testi-author">
+                        <div class="author-avatar">MT</div>
+                        <div class="author-info">
+                            <h4>Michelle Tan</h4>
+                            <p>Pengantin Baru</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testi 3 -->
+                <div class="testimonial-card">
+                    <div class="stars-rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testi-text">
+                        "Template Canva untuk undangan dan media sosial sangat cantik dan mudah diedit. Sangat menghemat waktu kami yang cukup padat."
+                    </p>
+                    <div class="testi-author">
+                        <div class="author-avatar">RO</div>
+                        <div class="author-info">
+                            <h4>Ryan & Olivia</h4>
+                            <p>Pengantin Baru</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testi 4 -->
+                <div class="testimonial-card">
+                    <div class="stars-rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testi-text">
+                        "Worth it! Semua file mudah digunakan bahkan melalui HP. Sangat membantu pasangan yang sibuk bekerja."
+                    </p>
+                    <div class="testi-author">
+                        <div class="author-avatar">DC</div>
+                        <div class="author-info">
+                            <h4>Daniel & Cindy</h4>
+                            <p>Pengantin Baru</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq">
+        <div class="max-width-container">
+            <div class="section-header text-center">
+                <span class="section-tagline">❓ Q&A Terkait Produk</span>
+                <h2 class="section-title">Pertanyaan yang Sering Diajukan</h2>
+                <p class="section-subtitle">Punya pertanyaan mengenai LUMÉRE Wedding Planner Kit? Temukan jawabannya di bawah ini.</p>
+            </div>
+
+            <div class="faq-accordion-wrapper">
+                <!-- FAQ Item 1 -->
+                <div class="faq-item" id="faq-1">
+                    <button class="faq-question" id="faq-q-1" aria-expanded="false">
+                        <span>Apakah produk ini berbentuk buku fisik?</span>
+                        <i class="fa-solid fa-chevron-down faq-arrow"></i>
+                    </button>
+                    <div class="faq-answer" id="faq-a-1">
+                        <p>Tidak. Seluruh produk berbentuk file digital (PDF, Excel, & Canva link) yang dapat langsung Anda unduh setelah pembayaran terkonfirmasi.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="faq-item" id="faq-2">
+                    <button class="faq-question" id="faq-q-2" aria-expanded="false">
+                        <span>Apakah file dapat dibuka melalui smartphone?</span>
+                        <i class="fa-solid fa-chevron-down faq-arrow"></i>
+                    </button>
+                    <div class="faq-answer" id="faq-a-2">
+                        <p>Ya. Semua file didesain khusus agar kompatibel dibuka di Android, iPhone, tablet, laptop maupun komputer Desktop Anda.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="faq-item" id="faq-3">
+                    <button class="faq-question" id="faq-q-3" aria-expanded="false">
+                        <span>Apakah template dapat diedit?</span>
+                        <i class="fa-solid fa-chevron-down faq-arrow"></i>
+                    </button>
+                    <div class="faq-answer" id="faq-a-3">
+                        <p>Ya. File template undangan Canva, spreadsheet Excel untuk budgeting, dan beberapa checklist lainnya dapat disesuaikan dan diedit sepenuhnya sesuai kebutuhan pernikahan Anda.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="faq-item" id="faq-4">
+                    <button class="faq-question" id="faq-q-4" aria-expanded="false">
+                        <span>Apakah produk dapat digunakan lebih dari satu kali?</span>
+                        <i class="fa-solid fa-chevron-down faq-arrow"></i>
+                    </button>
+                    <div class="faq-answer" id="faq-a-4">
+                        <p>Ya. Setelah satu kali pembelian, file tersebut adalah milik Anda selamanya dan dapat Anda salin (copy) serta gunakan kembali kapan saja tanpa batas waktu.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 5 -->
+                <div class="faq-item" id="faq-5">
+                    <button class="faq-question" id="faq-q-5" aria-expanded="false">
+                        <span>Apakah cocok untuk Wedding Organizer?</span>
+                        <i class="fa-solid fa-chevron-down faq-arrow"></i>
+                    </button>
+                    <div class="faq-answer" id="faq-a-5">
+                        <p>Sangat cocok. Produk ini didesain secara profesional sehingga dapat digunakan oleh calon pengantin mandiri maupun penyedia jasa Wedding Organizer untuk mengelola klien mereka.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 6 -->
+                <div class="faq-item" id="faq-6">
+                    <button class="faq-question" id="faq-q-6" aria-expanded="false">
+                        <span>Bagaimana jika file mengalami kendala?</span>
+                        <i class="fa-solid fa-chevron-down faq-arrow"></i>
+                    </button>
+                    <div class="faq-answer" id="faq-a-6">
+                        <p>Silakan hubungi layanan bantuan kami melalui WhatsApp (+62 812-3456-7890) atau email (support@lumerewedding.com). Kami akan mengirimkan ulang link dan file cadangan baru secara gratis.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Group Members Section -->
+    <section class="group-members-section" id="kelompok">
+        <div class="max-width-container">
+            <div class="section-header text-center">
+                <span class="section-tagline">👥 Anggota Kelompok</span>
+                <h2 class="section-title">Tim Pengembang Projek</h2>
+                <p class="section-subtitle">Dibuat dan dikembangkan sebagai tugas kuliah oleh mahasiswa program studi Teknologi Informasi.</p>
+            </div>
+
+            <div class="members-grid">
+                <!-- Member 1 -->
+                <div class="member-card">
+                    <div class="member-avatar">
+                        <i class="fa-solid fa-user-tie"></i>
+                    </div>
+                    <h3 class="member-name">Vallian Sugiarto</h3>
+                    <p class="member-nim">NIM: 312023001</p>
+                    <span class="member-role">Developer</span>
+                </div>
+                <!-- Member 2 -->
+                <div class="member-card">
+                    <div class="member-avatar">
+                        <i class="fa-solid fa-user-tie"></i>
+                    </div>
+                    <h3 class="member-name">Joey Joseph Septiawan</h3>
+                    <p class="member-nim">NIM: 312023009</p>
+                    <span class="member-role">Developer & Designer</span>
+                </div>
+                <!-- Member 3 -->
+                <div class="member-card">
+                    <div class="member-avatar">
+                        <i class="fa-solid fa-user-tie"></i>
+                    </div>
+                    <h3 class="member-name">Chu Minh Sia</h3>
+                    <p class="member-nim">NIM: 312023005</p>
+                    <span class="member-role">Product Owner</span>
+                </div>
+                <!-- Member 4 -->
+                <div class="member-card">
+                    <div class="member-avatar">
+                        <i class="fa-solid fa-user-tie"></i>
+                    </div>
+                    <h3 class="member-name">Siddharta Pratama Budiono</h3>
+                    <p class="member-nim">NIM: 312023017</p>
+                    <span class="member-role">Quality Analyst</span>
+                </div>
+                <!-- Member 5 -->
+                <div class="member-card">
+                    <div class="member-avatar">
+                        <i class="fa-solid fa-user-tie"></i>
+                    </div>
+                    <h3 class="member-name">Yunisah Situmorang</h3>
+                    <p class="member-nim">NIM: 3120230</p>
+                    <span class="member-role">Marketing & Content</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom CTA (Penutup) Section -->
+    <section class="bottom-cta-section">
+        <div class="bottom-cta-bg-overlay"></div>
+        <div class="max-width-container bottom-cta-wrapper text-center">
+            <h2 class="cta-title">💍 Wujudkan Pernikahan Impianmu dengan Persiapan yang Lebih Mudah</h2>
+            <p class="cta-subtitle">Dengan LUMÉRE Wedding Planner Kit, seluruh proses perencanaan pernikahan Anda menjadi lebih praktis, terstruktur, dan efisien.</p>
+            
+            <div class="cta-action-box">
+                <p class="cta-promo-tag">✨ Promo Simulasi Pembelian Khusus Tugas</p>
+                <div class="cta-price">Hanya <strong>Rp1,00</strong></div>
+                <button class="btn btn-primary btn-large btn-pulse checkout-trigger-btn" data-package="Ultimate Package" data-price="1" id="btn-bottom-cta">
+                    <i class="fa-solid fa-cart-shopping"></i> DAPATKAN SEKARANG
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="max-width-container footer-wrapper">
+            <div class="footer-logo">
+                💍 LUMÉRE <span class="logo-sub">WEDDING</span>
+            </div>
+            <p class="footer-text">© 2026 LUMÉRE Wedding. Hak Cipta Dilindungi Undang-Undang. Tugas Simulasi Transaksi Digital.</p>
+            <div class="footer-socials">
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Checkout & QRIS Modal -->
+    <div class="modal-overlay" id="checkout-modal">
+        <div class="modal-card">
+            <button class="modal-close-btn" id="btn-modal-close" aria-label="Tutup Modal">
+                <i class="fa-solid fa-times"></i>
+            </button>
+            
+            <!-- Step 1: Scan QRIS -->
+            <div class="modal-step-content" id="step-scan">
+                <h3 class="modal-title">💳 Simulasi Pembayaran</h3>
+                <p class="modal-subtitle">Selesaikan transaksi menggunakan QRIS untuk mendapatkan akses unduh.</p>
+                
+                <div class="modal-package-summary">
+                    <span class="summary-label">Paket Dipilih:</span>
+                    <span class="summary-value" id="summary-package-name">Ultimate Package</span>
+                </div>
+                
+                <div class="qris-payment-box">
+                    <div class="qris-header">
+                        <span class="qris-tag">QRIS</span>
+                        <span class="qris-gpn">GPN</span>
+                    </div>
+                    
+                    <!-- SVG-rendered Realistic QRIS Code -->
+                    <div class="qris-code-container">
+                        <div class="qris-logo-overlay">
+                            <span>QRIS</span>
+                        </div>
+                        <svg class="qris-svg" viewBox="0 0 100 100" id="qris-svg">
+                            <!-- QR Pattern Mockup -->
+                            <!-- Corners -->
+                            <rect x="5" y="5" width="20" height="20" fill="#000" />
+                            <rect x="7" y="7" width="16" height="16" fill="#fff" />
+                            <rect x="9" y="9" width="12" height="12" fill="#000" />
+                            
+                            <rect x="75" y="5" width="20" height="20" fill="#000" />
+                            <rect x="77" y="7" width="16" height="16" fill="#fff" />
+                            <rect x="79" y="9" width="12" height="12" fill="#000" />
+                            
+                            <rect x="5" y="75" width="20" height="20" fill="#000" />
+                            <rect x="7" y="77" width="16" height="16" fill="#fff" />
+                            <rect x="9" y="79" width="12" height="12" fill="#000" />
+                            
+                            <!-- Inside alignment checker -->
+                            <rect x="75" y="75" width="8" height="8" fill="#000" />
+                            <rect x="77" y="77" width="4" height="4" fill="#fff" />
+                            <rect x="78" y="78" width="2" height="2" fill="#000" />
+                            
+                            <!-- Random QR codes representing data -->
+                            <rect x="30" y="5" width="5" height="10" fill="#000" />
+                            <rect x="40" y="8" width="8" height="4" fill="#000" />
+                            <rect x="55" y="6" width="10" height="5" fill="#000" />
+                            <rect x="32" y="20" width="12" height="6" fill="#000" />
+                            
+                            <rect x="5" y="30" width="10" height="5" fill="#000" />
+                            <rect x="20" y="32" width="6" height="8" fill="#000" />
+                            <rect x="50" y="28" width="14" height="6" fill="#000" />
+                            <rect x="70" y="30" width="8" height="12" fill="#000" />
+                            
+                            <rect x="85" y="45" width="10" height="6" fill="#000" />
+                            <rect x="5" y="50" width="6" height="10" fill="#000" />
+                            <rect x="15" y="55" width="12" height="4" fill="#000" />
+                            
+                            <!-- Middle section (around center logo) -->
+                            <rect x="30" y="40" width="40" height="20" fill="#fff" />
+                            <rect x="28" y="48" width="8" height="8" fill="#000" />
+                            <rect x="64" y="46" width="8" height="8" fill="#000" />
+                            <rect x="38" y="65" width="15" height="5" fill="#000" />
+                            <rect x="60" y="62" width="8" height="12" fill="#000" />
+                            
+                            <rect x="30" y="75" width="12" height="8" fill="#000" />
+                            <rect x="50" y="80" width="15" height="6" fill="#000" />
+                            <rect x="48" y="72" width="6" height="6" fill="#000" />
+                            <rect x="25" y="88" width="20" height="4" fill="#000" />
+                            <rect x="70" y="88" width="8" height="6" fill="#000" />
+                        </svg>
+                    </div>
+                    
+                    <div class="qris-merchant-info">
+                        <span class="merchant-name">LUMÉRE WEDDING PLANNER</span>
+                        <span class="merchant-city">JAKARTA, ID</span>
+                        <div class="qris-amount">
+                            <span class="amount-label">NOMINAL:</span>
+                            <span class="amount-val" id="summary-price-display">Rp1,00</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="qris-instructions">
+                    <p><i class="fa-solid fa-mobile-screen"></i> Scan QRIS di atas menggunakan aplikasi e-wallet (OVO, GoPay, Dana, LinkAja) atau Mobile Banking Anda.</p>
+                </div>
+                
+                <div class="qris-timer-box">
+                    <span>Sisa Waktu Pembayaran:</span>
+                    <span class="timer-countdown" id="qris-timer">05:00</span>
+                </div>
+                
+                <div class="modal-action-divider"></div>
+                
+                <!-- Simulated Trigger Button for verification (Tugas) -->
+                <div class="simulation-trigger-wrapper">
+                    <p class="sim-help-text">Klik tombol di bawah ini untuk mensimulasikan pembayaran sukses:</p>
+                    <button class="btn btn-success btn-full" id="btn-simulate-success">
+                        <i class="fa-solid fa-circle-check"></i> SIMULASIKAN BAYAR BERHASIL (Rp1,00)
+                    </button>
+                </div>
+            </div>
+
+            <!-- Step 2: Payment Success & Downloads -->
+            <div class="modal-step-content hidden" id="step-success">
+                <div class="success-icon-wrapper">
+                    <div class="success-ring"></div>
+                    <i class="fa-solid fa-circle-check success-check"></i>
+                </div>
+                
+                <h3 class="modal-title success-title">🎉 Pembayaran Berhasil!</h3>
+                <p class="modal-subtitle">Terima kasih atas pembelian Anda. Akses Wedding Planner Kit Anda telah aktif.</p>
+                
+                <div class="success-invoice-box">
+                    <div class="invoice-row">
+                        <span>Status</span>
+                        <span class="status-badge">LUNAS</span>
+                    </div>
+                    <div class="invoice-row">
+                        <span>Paket</span>
+                        <strong id="invoice-package-name">Ultimate Package</strong>
+                    </div>
+                    <div class="invoice-row">
+                        <span>Total Nominal</span>
+                        <span class="invoice-price">Rp1,00</span>
+                    </div>
+                    <div class="invoice-row">
+                        <span>Metode</span>
+                        <span>QRIS Mandiri (Simulasi)</span>
+                    </div>
+                </div>
+                
+                <div class="download-action-box">
+                    <p class="download-tip">Silakan unduh file instruksi lengkap dan link akses template di bawah ini:</p>
+                    <a href="assets/planner-mock/LUMERE_Wedding_Planner_Kit.txt" download="LUMERE_Wedding_Planner_Kit.txt" class="btn btn-primary btn-large btn-full btn-download-pulse" id="btn-download-assets">
+                        <i class="fa-solid fa-circle-arrow-down"></i> UNDUH PLANNER KIT
+                    </a>
+                </div>
+                
+                <button class="btn btn-outline btn-full" id="btn-checkout-finish">Selesai</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Canvas Confetti Container -->
+    <div id="confetti-container"></div>
+
+    <!-- Custom JavaScript Logic -->
+    <script src="app.js"></script>
+</body>
+</html>
